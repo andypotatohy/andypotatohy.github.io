@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-09'
+  last_updated: '2026-12-09'
 papers:
   6dHFIA8AAAAJ:-_dYPAW6P2MC:
     citations: 3
@@ -18,7 +18,7 @@ papers:
     title: Automated MRI segmentation for individualized modeling of current flow in the human head
     year: '2013'
   6dHFIA8AAAAJ:1yQoGdGgb4wC:
-    citations: 12
+    citations: 13
     title: Comparison of optimized interferential stimulation using two pairs of electrodes and two arrays of electrodes
     year: '2021'
   6dHFIA8AAAAJ:2KloaMYe4IUC:
@@ -30,11 +30,11 @@ papers:
     title: Model-based assessment of race, sex, and electrode montage in ECT
     year: '2026'
   6dHFIA8AAAAJ:4fKUyHm3Qg0C:
-    citations: 37
+    citations: 40
     title: 'Correction: Measurements and models of electric fields in the in vivo human brain during transcranial electric stimulation'
     year: '2018'
   6dHFIA8AAAAJ:5Ul4iDaHHb8C:
-    citations: 168
+    citations: 172
     title: Can transcranial electric stimulation with multiple electrodes reach deep targets?
     year: '2019'
   6dHFIA8AAAAJ:7T2F9Uy0os0C:
@@ -42,11 +42,11 @@ papers:
     title: Impact of modeled field of view in electroconvulsive therapy current flow simulations
     year: '2023'
   6dHFIA8AAAAJ:8AbLer7MMksC:
-    citations: 9
+    citations: 8
     title: 'Exploration of the effect of race on cortical current flow due to transcranial direct current stimulation: comparison across Caucasian, Chinese, and Indian Standard Brains'
     year: '2018'
   6dHFIA8AAAAJ:9Nmd_mFXekcC:
-    citations: 26
+    citations: 30
     title: On the need of individually optimizing temporal interference stimulation of human brains due to inter-individual variability
     year: '2025'
   6dHFIA8AAAAJ:9vf0nzSNQJEC:
@@ -82,11 +82,11 @@ papers:
     title: 'ROAST-target: An open-source software tool for targeting transcranial electric stimulation'
     year: '2019'
   6dHFIA8AAAAJ:JQOojiI6XY0C:
-    citations: 15
+    citations: 17
     title: Deep learning achieves neuroradiologist-level performance in detecting hydrocephalus requiring treatment
     year: '2022'
   6dHFIA8AAAAJ:K3LRdlH-MEoC:
-    citations: 264
+    citations: 265
     title: Low frequency transcranial electrical stimulation does not entrain sleep rhythms measured by human intracranial recordings
     year: '2017'
   6dHFIA8AAAAJ:KxtntwgDAa4C:
@@ -94,7 +94,7 @@ papers:
     title: "Transcranial direct current stimulation in obsessive\u2013compulsive disorder: emerging clinical evidence and considerations for optimal montage of electrodes"
     year: '2015'
   6dHFIA8AAAAJ:LPZeul_q3PIC:
-    citations: 727
+    citations: 738
     title: Immediate neurophysiological effects of transcranial electrical stimulation
     year: '2018'
   6dHFIA8AAAAJ:ML0RJ9NH7IQC:
@@ -106,7 +106,7 @@ papers:
     title: "The New York Head (ICBM-NY)\u2013description of the provided data"
     year: '2017'
   6dHFIA8AAAAJ:N5tVd3kTz84C:
-    citations: 21
+    citations: 22
     title: Segmentation of MRI head anatomy using deep volumetric networks and multiple spatial priors
     year: '2021'
   6dHFIA8AAAAJ:OU6Ihb5iCvQC:
@@ -130,7 +130,7 @@ papers:
     title: A highly detailed FEM volume conductor model based on the ICBM152 average head template for EEG source imaging and TCS targeting
     year: '2015'
   6dHFIA8AAAAJ:Tiz5es2fbqcC:
-    citations: 29
+    citations: 31
     title: Neurocranial Electrostimulation Models, Systems, Devices and Methods
     year: '2016'
   6dHFIA8AAAAJ:URolC5Kub84C:
@@ -150,7 +150,7 @@ papers:
     title: 'Proceedings# 12: Influence of incorporating electrode information from MR images: Towards building more realistic forward models'
     year: '2019'
   6dHFIA8AAAAJ:W5xh706n7nkC:
-    citations: 13
+    citations: 14
     title: 'Applications of open-source software ROAST in clinical studies: A review'
     year: '2022'
   6dHFIA8AAAAJ:WA5NYHcadZ8C:
@@ -158,19 +158,19 @@ papers:
     title: Enhanced tES and tDCS computational models by meninges emulation
     year: '2020'
   6dHFIA8AAAAJ:XD-gHx7UXLsC:
-    citations: 16
+    citations: 17
     title: High-performance open-source Ai for breast cancer detection and localization in MRI
     year: '2025'
   6dHFIA8AAAAJ:XiSMed-E-HIC:
-    citations: 710
+    citations: 726
     title: Measurements and models of electric fields in the in vivo human brain during transcranial electric stimulation
     year: '2017'
   6dHFIA8AAAAJ:XiVPGOgt02cC:
-    citations: 99
+    citations: 100
     title: Combined behavioral and electrophysiological evidence for a direct cortical effect of prefrontal tDCS on disorders of consciousness
     year: '2020'
   6dHFIA8AAAAJ:Y5dfb0dijaUC:
-    citations: 81
+    citations: 84
     title: Optimization of interferential stimulation of the human brain with electrode arrays
     year: '2020'
   6dHFIA8AAAAJ:ZfRJV9d4-WMC:
@@ -190,7 +190,7 @@ papers:
     title: 'Proceedings# 13: Improving penetration depth of transcranial electrical stimulation without compromising surface focality: A modeling analysis'
     year: '2019'
   6dHFIA8AAAAJ:eMMeJKvmdy0C:
-    citations: 23
+    citations: 24
     title: Concurrent imaging of markers of current flow and neurophysiological changes during tDCS
     year: '2020'
   6dHFIA8AAAAJ:eflP2zaiRacC:
@@ -202,7 +202,7 @@ papers:
     title: Assessing suitability of ultra-low-field MRI for TES electric field models
     year: '2026'
   6dHFIA8AAAAJ:fEOibwPWpKIC:
-    citations: 27
+    citations: 30
     title: Mapping the electric field of high-definition transcranial electrical stimulation across the lifespan
     year: '2024'
   6dHFIA8AAAAJ:geHnlv5EZngC:
@@ -214,11 +214,11 @@ papers:
     title: "STRENGTH OF TDCS-INDUCED ELECTRICAL FIELD IS ASSOCIATED WITH PSYCHOPHYSIOLOGICAL HABITUATION AND PREDICTS SYMPTOM REDUCTION IN RESPONSE TO TDCS plus VIRTUAL REALITY EXPOSURE \u2026"
     year: '2024'
   6dHFIA8AAAAJ:j8SEvjWlNXcC:
-    citations: 33
+    citations: 35
     title: Early detection of breast cancer in MRI using AI
     year: '2025'
   6dHFIA8AAAAJ:l7t_Zn2s7bgC:
-    citations: 479
+    citations: 482
     title: "Realistic volumetric-approach to simulate transcranial electric stimulation\u2014ROAST\u2014a fully automated open-source pipeline"
     year: '2019'
   6dHFIA8AAAAJ:nb7KW1ujOQ8C:
@@ -262,7 +262,7 @@ papers:
     title: Direct experimental validation of computational current flow models with intra-cranial recordings in human and non-human primates
     year: '2017'
   6dHFIA8AAAAJ:uWQEDVKXjbEC:
-    citations: 55
+    citations: 56
     title: Fully automated whole-head segmentation with improved smoothness and continuity, with theory reviewed
     year: '2015'
   6dHFIA8AAAAJ:uWiczbcajpAC:
@@ -274,7 +274,7 @@ papers:
     title: Morphological bias of the MNI152 brain
     year: '2026'
   6dHFIA8AAAAJ:wbdj-CoPYUoC:
-    citations: 16
+    citations: 17
     title: "Computational finite element method (FEM) forward modeling workflow for transcranial direct current stimulation (tDCS) current flow on MRI-derived head: Simpleware and COMSOL \u2026"
     year: '2019'
   6dHFIA8AAAAJ:zLWjf1WUPmwC:
