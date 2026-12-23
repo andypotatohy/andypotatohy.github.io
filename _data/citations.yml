@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-18'
+  last_updated: '2026-12-23'
 papers:
   6dHFIA8AAAAJ:-_dYPAW6P2MC:
     citations: 3
@@ -14,7 +14,7 @@ papers:
     title: 'Combined behavioral and electrophysiological evidence for a direct cortical effect of prefrontal tDCS on disorders of consciousness. Sci Rep 2020; 10: 4323'
     year: '2018'
   6dHFIA8AAAAJ:1sJd4Hv_s6UC:
-    citations: 221
+    citations: 222
     title: Automated MRI segmentation for individualized modeling of current flow in the human head
     year: '2013'
   6dHFIA8AAAAJ:1yQoGdGgb4wC:
@@ -34,7 +34,7 @@ papers:
     title: 'Correction: Measurements and models of electric fields in the in vivo human brain during transcranial electric stimulation'
     year: '2018'
   6dHFIA8AAAAJ:5Ul4iDaHHb8C:
-    citations: 174
+    citations: 175
     title: Can transcranial electric stimulation with multiple electrodes reach deep targets?
     year: '2019'
   6dHFIA8AAAAJ:7T2F9Uy0os0C:
@@ -46,7 +46,7 @@ papers:
     title: 'Exploration of the effect of race on cortical current flow due to transcranial direct current stimulation: comparison across Caucasian, Chinese, and Indian Standard Brains'
     year: '2018'
   6dHFIA8AAAAJ:9Nmd_mFXekcC:
-    citations: 33
+    citations: 34
     title: On the need of individually optimizing temporal interference stimulation of human brains due to inter-individual variability
     year: '2025'
   6dHFIA8AAAAJ:9vf0nzSNQJEC:
@@ -77,6 +77,10 @@ papers:
     citations: 0
     title: 'Proceedings# 23: Inaccurate segmentation of lesioned brains can significantly affect targeted transcranial electrical stimulation on stroke patients'
     year: '2019'
+  6dHFIA8AAAAJ:EYYDruWGBe4C:
+    citations: 1
+    title: Radiologist-Level Performance Using Deep Learning for Segmentation of Breast Cancers
+    year: '2022'
   6dHFIA8AAAAJ:J-pR_7NvFogC:
     citations: 0
     title: 'ROAST-target: An open-source software tool for targeting transcranial electric stimulation'
@@ -94,12 +98,12 @@ papers:
     title: "Transcranial direct current stimulation in obsessive\u2013compulsive disorder: emerging clinical evidence and considerations for optimal montage of electrodes"
     year: '2015'
   6dHFIA8AAAAJ:LPZeul_q3PIC:
-    citations: 743
+    citations: 742
     title: Immediate neurophysiological effects of transcranial electrical stimulation
     year: '2018'
   6dHFIA8AAAAJ:ML0RJ9NH7IQC:
-    citations: 0
-    title: 'Safety and tolerability of temporal interference stimulation in humans: a systematic review and meta-analysis of an emerging deep neuromodulation technology'
+    citations: 2
+    title: 'Safety and tolerability of temporal interference stimulation in humans: A systematic review and meta-analysis of an emerging deep neuromodulation technology'
     year: '2026'
   6dHFIA8AAAAJ:Mojj43d5GZwC:
     citations: 0
@@ -138,7 +142,7 @@ papers:
     title: Neuronavigation-free and MRI-free Localization of Deep Brain Targets
     year: '2026'
   6dHFIA8AAAAJ:UxriW0iASnsC:
-    citations: 334
+    citations: 335
     title: "The New York Head\u2014A precise standardized volume conductor model for EEG source localization and tES targeting"
     year: '2016'
   6dHFIA8AAAAJ:VLnqNzywnoUC:
@@ -162,7 +166,7 @@ papers:
     title: High-performance open-source Ai for breast cancer detection and localization in MRI
     year: '2025'
   6dHFIA8AAAAJ:XiSMed-E-HIC:
-    citations: 727
+    citations: 728
     title: Measurements and models of electric fields in the in vivo human brain during transcranial electric stimulation
     year: '2017'
   6dHFIA8AAAAJ:XiVPGOgt02cC:
@@ -170,7 +174,7 @@ papers:
     title: Combined behavioral and electrophysiological evidence for a direct cortical effect of prefrontal tDCS on disorders of consciousness
     year: '2020'
   6dHFIA8AAAAJ:Y5dfb0dijaUC:
-    citations: 85
+    citations: 86
     title: Optimization of interferential stimulation of the human brain with electrode arrays
     year: '2020'
   6dHFIA8AAAAJ:ZfRJV9d4-WMC:
